@@ -105,8 +105,93 @@ button{font:500 16px "Alegreya Sans",sans-serif;cursor:pointer}
       </g>
       <path class="road" d="M120 232 C160 200 120 175 190 160 S240 120 215 105 S250 80 252 68" fill="none" stroke="#f3e6c4" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 9"/>
     </svg></div>
-    <p class="r">Tu aimes la Provence, ses traditions, ses danses. Alors je t'emmène dans son coin le plus secret, celui de Giono&nbsp;: des collines sauvages, des champs de lavande, des villages perchés.</p>
-    <p class="lead r">Là-haut, à Mane, un vieux couvent t'attend.</p>
+    <p class="r">Je t'emmène dans le coin le plus secret de la Provence, celui de Giono&nbsp;: des collines sauvages, des champs de lavande, des villages perchés.</p>
+  </section>
+
+  <style>
+  .fz{position:relative;width:min(440px,92vw)}
+  .fz svg{display:block;width:100%;height:auto}
+  .fz canvas{position:absolute;inset:-4px;width:calc(100% + 8px);height:calc(100% + 8px);touch-action:none;cursor:pointer;border-radius:14px;transition:opacity 1.6s ease}
+  .fz canvas.gone{opacity:0;pointer-events:none}
+  .fhint{font:italic 20px "IM Fell English",serif;color:var(--or);transition:opacity .8s}
+  .fhint.gone{opacity:0}
+  .after{opacity:0;transform:translateY(12px);transition:opacity 1.4s ease,transform 1.4s ease}
+  .after.in{opacity:1;transform:none}
+  </style>
+  <section class="scene" data-bg="#0f2230" data-fx="frost">
+    <div class="fz r"><svg class="conv" id="conv2" viewBox="0 0 400 250" aria-label="Le Couvent des Minimes la nuit, ses jardins en terrasses, et le village de Mane perché sur la colline">
+      <defs>
+        <radialGradient id="mg2"><stop offset="0" stop-color="#f3e6c4" stop-opacity=".45"/><stop offset="1" stop-color="#f3e6c4" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle cx="338" cy="38" r="40" fill="url(#mg2)"/>
+      <circle cx="338" cy="38" r="14" fill="#f3e6c4"/>
+      <g fill="#f7f3ec"><circle cx="40" cy="22" r="1.2"/><circle cx="92" cy="12" r="1"/><circle cx="210" cy="18" r="1.3"/><circle cx="262" cy="34" r=".9"/><circle cx="388" cy="80" r="1"/><circle cx="20" cy="60" r=".8"/></g>
+      <!-- colline de Mane et son village perché -->
+      <path d="M0 118 Q40 78 88 76 Q120 44 160 48 Q200 52 228 82 Q300 96 400 92 V250 H0Z" fill="#1f3a2f"/>
+      <g fill="#a99d86">
+        <rect x="104" y="58" width="16" height="16"/><rect x="122" y="52" width="14" height="22"/><rect x="138" y="44" width="10" height="30"/><rect x="150" y="54" width="18" height="20"/><rect x="170" y="60" width="14" height="16"/>
+      </g>
+      <g fill="#6e4a3c"><polygon points="102,58 112,51 122,58"/><polygon points="120,52 129,45 138,52"/><polygon points="136,44 143,34 150,44"/><polygon points="148,54 159,47 170,54"/><polygon points="168,60 177,54 186,60"/></g>
+      <g fill="#f2c35b"><rect x="110" y="64" width="3" height="4"/><rect x="127" y="60" width="3" height="4"/><rect x="142" y="52" width="2.5" height="4"/><rect x="158" y="62" width="3" height="4"/></g>
+      <!-- cyprès -->
+      <g fill="#10291f">
+        <path d="M150 156 C142 128 146 100 154 84 C162 100 166 128 158 156Z"/>
+        <path d="M137 160 C131 138 134 118 140 106 C146 118 149 138 143 160Z"/>
+        <path d="M352 152 C345 128 348 106 355 92 C362 106 365 128 358 152Z"/>
+      </g>
+      <!-- le couvent -->
+      <g>
+        <rect x="168" y="112" width="170" height="44" fill="#d9ccb2"/>
+        <polygon points="164,113 252,98 342,113" fill="#7a4536"/>
+        <rect x="232" y="92" width="44" height="64" fill="#e3d7bf"/>
+        <polygon points="228,93 254,74 280,93" fill="#7a4536"/>
+        <circle cx="254" cy="104" r="6" fill="#b5a88e"/><circle cx="254" cy="104" r="3.5" fill="#f2c35b" class="w"/>
+        <rect x="284" y="66" width="18" height="90" fill="#e3d7bf"/>
+        <polygon points="281,67 293,54 305,67" fill="#7a4536"/>
+        <path d="M288 54 Q293 42 298 54" fill="none" stroke="#3a3a3a" stroke-width="1.2"/>
+        <line x1="293" y1="42" x2="293" y2="36" stroke="#3a3a3a" stroke-width="1.2"/>
+        <rect x="289" y="76" width="8" height="12" rx="4" fill="#2b3d2f"/>
+        <!-- cloître -->
+        <g fill="#5d5444">
+          <path d="M174 156 v-14 a6 6 0 0 1 12 0 v14z"/><path d="M190 156 v-14 a6 6 0 0 1 12 0 v14z"/><path d="M206 156 v-14 a6 6 0 0 1 12 0 v14z"/>
+        </g>
+        <!-- fenêtres qui s'allument -->
+        <g>
+          <rect class="w" x="178" y="120" width="7" height="11" rx="3.5"/>
+          <rect class="w" x="196" y="120" width="7" height="11" rx="3.5"/>
+          <rect class="w" x="214" y="120" width="7" height="11" rx="3.5"/>
+          <rect class="w" x="243" y="128" width="7" height="13" rx="3.5"/>
+          <rect class="w" x="258" y="128" width="7" height="13" rx="3.5"/>
+          <rect class="w" x="310" y="120" width="7" height="11" rx="3.5"/>
+          <rect class="w" x="324" y="120" width="7" height="11" rx="3.5"/>
+          <rect class="w" x="310" y="138" width="7" height="11" rx="3.5"/>
+        </g>
+        <rect x="247" y="144" width="14" height="12" rx="7" fill="#4a2a1e"/>
+      </g>
+      <!-- jardins en terrasses -->
+      <path d="M0 160 Q200 150 400 158 V250 H0Z" fill="#1a3226"/>
+      <path d="M0 160 Q200 150 400 158" fill="none" stroke="#56634f" stroke-width="2.5"/>
+      <path d="M0 192 Q200 182 400 190 V250 H0Z" fill="#17301f"/>
+      <path d="M0 192 Q200 182 400 190" fill="none" stroke="#56634f" stroke-width="2.5"/>
+      <path d="M0 224 Q200 214 400 222 V250 H0Z" fill="#142a1b"/>
+      <path d="M0 224 Q200 214 400 222" fill="none" stroke="#56634f" stroke-width="2.5"/>
+      <!-- arbres fruitiers -->
+      <g>
+        <g fill="#2c4a37"><circle cx="40" cy="170" r="8"/><circle cx="85" cy="168" r="7"/><circle cx="360" cy="168" r="8"/><circle cx="60" cy="202" r="9"/><circle cx="330" cy="200" r="9"/></g>
+        <g stroke="#3a2a1e" stroke-width="2"><line x1="40" y1="178" x2="40" y2="186"/><line x1="85" y1="175" x2="85" y2="185"/><line x1="360" y1="176" x2="360" y2="186"/><line x1="60" y1="211" x2="60" y2="220"/><line x1="330" y1="209" x2="330" y2="218"/></g>
+      </g>
+      <!-- rangs de lavande -->
+      <g stroke="#7a64b8" stroke-width="3.2" stroke-linecap="round">
+        <path d="M110 176 h40"/><path d="M160 175 h40"/><path d="M210 175 h40"/><path d="M260 176 h40"/>
+        <path d="M110 182 h40"/><path d="M160 181 h40"/><path d="M210 181 h40"/><path d="M260 182 h40"/>
+      </g>
+      <!-- le bassin -->
+      <ellipse cx="200" cy="208" rx="46" ry="7" fill="#2b4560"/>
+      <ellipse cx="214" cy="207" rx="6" ry="1.8" fill="#f3e6c4" opacity=".8"/>
+      <ellipse cx="200" cy="208" rx="46" ry="7" fill="none" stroke="#6b7a68" stroke-width="2"/>
+    </svg><canvas id="frost" aria-label="Vitre givrée : glisse le doigt pour l'effacer"></canvas></div>
+    <p class="fhint r" id="fhint">Efface le givre du bout du doigt…</p>
+    <p class="lead after" id="fafter">Là-haut, à Mane, un vieux couvent t'attend.</p>
   </section>
 
   <style>
@@ -234,7 +319,28 @@ button{font:500 16px "Alegreya Sans",sans-serif;cursor:pointer}
     <h2 class="r">Mais ce n'est pas tout.</h2>
     <p class="r">Ce qui t'attend derrière ces murs, tu le découvriras dans le chapitre II. Quand ? Surprise.</p>
     <div class="lock r" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#e3b75e" stroke-width="1.6" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="16" r="1.2" fill="#e3b75e"/></svg></div>
-    <p class="r gold" style="font:italic 22px 'IM Fell English',serif">Un seul indice : glisse ton maillot de bain dans la valise.</p>
+  </section>
+
+  <style>
+  .hrt{width:min(320px,78vw);overflow:visible}
+  .hrt .st{fill:#fff7e0;opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(0)}
+  .scene.on .hrt .st{animation:star .6s var(--d) cubic-bezier(.2,1.8,.4,1) forwards}
+  @keyframes star{to{opacity:1;transform:scale(1)}}
+  .hrt .ln{fill:none;stroke:#e3b75e;stroke-width:.35;stroke-linejoin:round;stroke-dasharray:120;stroke-dashoffset:120;filter:drop-shadow(0 0 1.2px #e3b75e)}
+  .scene.on .hrt .ln{animation:line 2.6s 5s ease-in-out forwards}
+  @keyframes line{to{stroke-dashoffset:0}}
+  .hrt .gl{fill:#e3b75e;opacity:0}
+  .scene.on .hrt .gl{animation:glow 3s 7.4s ease-in-out forwards}
+  @keyframes glow{40%{opacity:.35}100%{opacity:.16}}
+  .bgst{position:absolute;inset:0;pointer-events:none}
+  .bgst i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.5;animation:tw2 3s ease-in-out infinite alternate}
+  @keyframes tw2{to{opacity:.12}}
+  </style>
+  <section class="scene" data-bg="#070f18" data-fx="heart">
+    <div class="bgst" id="bgst"></div>
+    <p class="lead r" style="position:relative">Lève les yeux…</p>
+    <svg class="hrt" viewBox="-19 -15 38 32" aria-label="Des étoiles qui dessinent un cœur dans le ciel"><path class="gl" d="M0.00 -5.00 L1.31 -8.37 L7.65 -11.92 L14.83 -8.02 L14.83 0.26 L7.65 7.89 L1.31 14.16 L0.00 17.00 L-1.31 14.16 L-7.65 7.89 L-14.83 0.26 L-14.83 -8.02 L-7.65 -11.92 L-1.31 -8.37Z"/><path class="ln" d="M0.00 -5.00 L1.31 -8.37 L7.65 -11.92 L14.83 -8.02 L14.83 0.26 L7.65 7.89 L1.31 14.16 L0.00 17.00 L-1.31 14.16 L-7.65 7.89 L-14.83 0.26 L-14.83 -8.02 L-7.65 -11.92 L-1.31 -8.37Z"/><circle class="st" cx="0.00" cy="-5.00" r=".9" style="--d:1.60s"/><circle class="st" cx="1.31" cy="-8.37" r=".9" style="--d:1.82s"/><circle class="st" cx="7.65" cy="-11.92" r=".9" style="--d:2.04s"/><circle class="st" cx="14.83" cy="-8.02" r=".9" style="--d:2.26s"/><circle class="st" cx="14.83" cy="0.26" r=".9" style="--d:2.48s"/><circle class="st" cx="7.65" cy="7.89" r=".9" style="--d:2.70s"/><circle class="st" cx="1.31" cy="14.16" r=".9" style="--d:2.92s"/><circle class="st" cx="0.00" cy="17.00" r=".9" style="--d:3.14s"/><circle class="st" cx="-1.31" cy="14.16" r=".9" style="--d:3.36s"/><circle class="st" cx="-7.65" cy="7.89" r=".9" style="--d:3.58s"/><circle class="st" cx="-14.83" cy="0.26" r=".9" style="--d:3.80s"/><circle class="st" cx="-14.83" cy="-8.02" r=".9" style="--d:4.02s"/><circle class="st" cx="-7.65" cy="-11.92" r=".9" style="--d:4.24s"/><circle class="st" cx="-1.31" cy="-8.37" r=".9" style="--d:4.46s"/></svg>
+    <p class="r" style="position:relative;font:italic clamp(24px,6.5vw,30px) 'IM Fell English',serif;color:var(--or)">Parmi toutes les étoiles, c'est toi.</p>
   </section>
 
   <style>
@@ -338,6 +444,9 @@ button{font:500 16px "Alegreya Sans",sans-serif;cursor:pointer}
     pair:()=>{after(600,()=>{spark(W*.3,H*.25,30,2.4);spark(W*.7,H*.25,30,2.4)})},
     windows:s=>{const c=$('conv');c.classList.remove('lit');after(3800,()=>{c.classList.add('lit');const[x,y]=center(c);spark(x,y,40,2.6)})},
     glow:()=>{after(900,()=>spark(W/2,H/2,90,3.4))},
+    frost:()=>initFrost(),
+    heart:()=>{const b=$('bgst');if(!b.innerHTML)b.innerHTML=Array.from({length:40},()=>`<i style="left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:-${(Math.random()*3).toFixed(1)}s"></i>`).join('');
+      after(8000,()=>{const h=document.querySelector('.hrt');const[x,y]=center(h);spark(x,y,110,3.6);chime()})},
     final:()=>{snowBoost=2.2;after(2300,()=>{spark(W/2,H*.35,140,4.2);chime()});after(4200,()=>{spark(W*.2,H*.3,60,3.2);spark(W*.8,H*.3,60,3.2)})}
   };
   const show=n=>{
@@ -348,16 +457,49 @@ button{font:500 16px "Alegreya Sans",sans-serif;cursor:pointer}
     $('tap').classList.remove('on');
     const rs=[...s.querySelectorAll('.r')];revealing=true;
     rs.forEach((r,k)=>after(500+k*1300,()=>r.classList.add('in')));
-    after(500+rs.length*1300,()=>{revealing=false;if(n<scenes.length-1)$('tap').classList.add('on')});
+    after(500+rs.length*1300,()=>{revealing=false;if(n<scenes.length-1&&!(s.dataset.fx==='frost'&&!frostDone))$('tap').classList.add('on')});
     if(s.dataset.fx)fx[s.dataset.fx](s);
     cur=n;
   };
+  /* frost to wipe with a finger */
+  let frostDone=true,meltAt=0;
+  const initFrost=()=>{
+    frostDone=false;
+    const c=$('frost'),g=c.getContext('2d');
+    c.classList.remove('gone');$('fhint').classList.remove('gone');$('fafter').classList.remove('in');$('conv2').classList.remove('lit');
+    after(600,()=>{
+      const b=c.getBoundingClientRect();c.width=Math.round(b.width);c.height=Math.round(b.height);
+      g.globalCompositeOperation='source-over';
+      const gr=g.createLinearGradient(0,0,c.width,c.height);gr.addColorStop(0,'rgba(226,238,246,.96)');gr.addColorStop(1,'rgba(196,216,232,.96)');
+      g.fillStyle=gr;g.fillRect(0,0,c.width,c.height);
+      for(let k=0;k<900;k++){g.fillStyle=`rgba(255,255,255,${Math.random()*.6})`;g.fillRect(Math.random()*c.width,Math.random()*c.height,1.5,1.5)}
+      g.strokeStyle='rgba(255,255,255,.55)';g.lineWidth=1;
+      for(let k=0;k<26;k++){let x=Math.random()*c.width,y=Math.random()*c.height,a=Math.random()*6.28;g.beginPath();g.moveTo(x,y);for(let m=0;m<7;m++){const L=6+Math.random()*12;const nx=x+Math.cos(a)*L,ny=y+Math.sin(a)*L;g.lineTo(nx,ny);g.moveTo(nx,ny);g.lineTo(nx+Math.cos(a+.9)*L*.5,ny+Math.sin(a+.9)*L*.5);g.moveTo(nx,ny);g.lineTo(nx+Math.cos(a-.9)*L*.5,ny+Math.sin(a-.9)*L*.5);g.moveTo(nx,ny);x=nx;y=ny;a+=(Math.random()-.5)*.6}g.stroke()}
+      g.globalCompositeOperation='destination-out';
+    });
+    let down=false,lastCheck=0;
+    const rub=e=>{if(frostDone)return;const b=c.getBoundingClientRect();const x=(e.clientX-b.left)*c.width/b.width,y=(e.clientY-b.top)*c.height/b.height;
+      const r=Math.max(c.width,c.height)*.09;const rg=g.createRadialGradient(x,y,0,x,y,r);rg.addColorStop(0,'rgba(0,0,0,1)');rg.addColorStop(.6,'rgba(0,0,0,.8)');rg.addColorStop(1,'rgba(0,0,0,0)');
+      g.fillStyle=rg;g.beginPath();g.arc(x,y,r,0,6.283);g.fill();
+      if(Math.random()<.35)spark(e.clientX,e.clientY,2,1.4,'247,243,236');
+      const n=performance.now();if(n-lastCheck>250){lastCheck=n;check()}};
+    const check=()=>{const d=g.getImageData(0,0,c.width,c.height).data;let clear=0,tot=0;for(let k=3;k<d.length;k+=64){tot++;if(d[k]<60)clear++}
+      if(clear/tot>.5)melt()};
+    const melt=()=>{if(frostDone)return;frostDone=true;meltAt=performance.now();c.classList.add('gone');$('fhint').classList.add('gone');
+      const cv2=$('conv2');setTimeout(()=>{cv2.classList.add('lit');const[x,y]=center(cv2);spark(x,y,70,3.2);chime()},500);
+      setTimeout(()=>{$('fafter').classList.add('in');$('tap').classList.add('on')},1600)};
+    c.onpointerdown=e=>{down=true;c.setPointerCapture(e.pointerId);rub(e)};
+    c.onpointermove=e=>{if(down)rub(e)};
+    c.onpointerup=c.onpointercancel=()=>{down=false};
+    if(reduce)after(0,melt);
+  };
   const next=()=>{
     if(cur<0)return;
-    if(revealing){clear();const s=scenes[cur];s.querySelectorAll('.r').forEach(r=>r.classList.add('in'));if(s.dataset.fx==='windows')$('conv').classList.add('lit');revealing=false;if(cur<scenes.length-1)$('tap').classList.add('on');return}
+    if(scenes[cur].dataset.fx==='frost'&&!frostDone)return;
+    if(revealing){clear();const s=scenes[cur];s.querySelectorAll('.r').forEach(r=>r.classList.add('in'));if(s.dataset.fx==='windows')$('conv').classList.add('lit');revealing=false;if(cur<scenes.length-1&&frostDone)$('tap').classList.add('on');return}
     if(cur<scenes.length-1)show(cur+1);
   };
-  $('story').addEventListener('click',e=>{if(e.target.closest('button'))return;spark(e.clientX,e.clientY,14,2);next()});
+  $('story').addEventListener('click',e=>{if(e.target.closest('button')||e.target.closest('canvas'))return;if(performance.now()-meltAt<1800)return;spark(e.clientX,e.clientY,14,2);next()});
   $('back').addEventListener('click',e=>{e.stopPropagation();if(cur>0)show(cur-1)});
   $('again').addEventListener('click',e=>{e.stopPropagation();show(0)});
   addEventListener('keydown',e=>{if(cur<0)return;if(e.key==='ArrowRight'||e.key===' ')next();if(e.key==='ArrowLeft'&&cur>0)show(cur-1)});
